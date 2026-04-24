@@ -1,0 +1,4 @@
+# Esta carpeta se llena automaticamente cuando corres `python main.py`
+# dentro del proyecto muestraintegradornt20261.
+# Las graficas PNG generadas por matplotlib se copian aqui para que
+# React las pueda mostrar en el Dashboard de Analitica.
